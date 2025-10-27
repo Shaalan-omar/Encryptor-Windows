@@ -1,0 +1,10 @@
+^C:\USERS\SHAALAN\DESKTOP\USB\USB_ENCRYPTOR\BUILD\CMAKEFILES\4CF696C8F736462E0709A2113622AA9F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Shaalan/Desktop/USB/usb_encryptor -BC:/Users/Shaalan/Desktop/USB/usb_encryptor/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Shaalan/Desktop/USB/usb_encryptor/build/usb_encryptor.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

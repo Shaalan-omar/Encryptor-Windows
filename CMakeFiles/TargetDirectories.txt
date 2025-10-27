@@ -1,0 +1,3 @@
+C:/Users/Shaalan/Desktop/USB/usb_encryptor/build/CMakeFiles/usb_encryptor.dir
+C:/Users/Shaalan/Desktop/USB/usb_encryptor/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Shaalan/Desktop/USB/usb_encryptor/build/CMakeFiles/ZERO_CHECK.dir
