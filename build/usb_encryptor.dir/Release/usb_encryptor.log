@@ -1,0 +1,17 @@
+﻿  Building Custom Rule C:/Users/Shaalan/Desktop/USB/usb_encryptor/CMakeLists.txt
+  main.cpp
+  gui.cpp
+  gui_utils.cpp
+  quote_utils.cpp
+  hash_utils.cpp
+  crypto_utils.cpp
+  key_utils.cpp
+  imgui.cpp
+  imgui_draw.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  imgui_demo.cpp
+  imgui_impl_sdl2.cpp
+  imgui_impl_opengl3.cpp
+  Generating Code...
+  usb_encryptor.vcxproj -> C:\Users\Shaalan\Desktop\USB\usb_encryptor\build\Release\usb_encryptor.exe
